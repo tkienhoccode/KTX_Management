@@ -1,0 +1,211 @@
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\bin\Debug\KTX_Management.exe.config
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\bin\Debug\KTX_Management.exe
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\bin\Debug\KTX_Management.pdb
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\bin\Debug\EntityFramework.dll
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\bin\Debug\EntityFramework.xml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\KTX_Management.csproj.AssemblyReference.cache
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\MainWindow.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\Views\DashboardView.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\Views\HoaDonView.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\Views\HopDongForm.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\Views\HopDongView.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\Views\LoginWindow.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\Views\PhongView.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\Views\SinhVienForm.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\Views\SinhVienView.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\MainWindow.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\Views\DashboardView.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\Views\HoaDonView.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\Views\HopDongForm.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\Views\HopDongView.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\Views\LoginWindow.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\Views\PhongView.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\Views\SinhVienForm.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\Views\SinhVienView.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\App.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\KTX_Management_Content.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\KTX_Management_MarkupCompile.cache
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\KTX_Management.g.resources
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\KTX_Management.Properties.Resources.resources
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\KTX_Management.csproj.GenerateResource.cache
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\KTX_Management.csproj.CoreCompileInputs.cache
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\KTX_Mana.2823EEB3.Up2Date
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\KTX_Management.exe
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\KTX_Management.pdb
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\KTX_Management.exe.config
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\Views\ReportView.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an\KTX_Management\KTX_Management\obj\Debug\Views\ReportView.g.cs
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\bin\Debug\KTX_Management.exe.config
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\bin\Debug\KTX_Management.exe
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\bin\Debug\KTX_Management.pdb
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\bin\Debug\EntityFramework.dll
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\bin\Debug\EntityFramework.xml
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management.csproj.AssemblyReference.cache
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\MainWindow.baml
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\DashboardView.baml
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\HoaDonView.baml
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\HopDongForm.baml
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\HopDongView.baml
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\LoginWindow.baml
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\PhongView.baml
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\ReportView.baml
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\SinhVienForm.baml
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\SinhVienView.baml
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\MainWindow.g.cs
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\DashboardView.g.cs
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\HoaDonView.g.cs
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\HopDongForm.g.cs
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\HopDongView.g.cs
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\LoginWindow.g.cs
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\PhongView.g.cs
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\ReportView.g.cs
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\SinhVienForm.g.cs
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\SinhVienView.g.cs
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\App.g.cs
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management_Content.g.cs
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management_MarkupCompile.cache
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management.g.resources
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management.Properties.Resources.resources
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management.csproj.GenerateResource.cache
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management.csproj.CoreCompileInputs.cache
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Mana.2823EEB3.Up2Date
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management.exe
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management.pdb
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management_MarkupCompile.lref
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\HoaDonDetailForm.baml
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\HoaDonDetailForm.g.cs
+C:\Users\DucNguyen\Desktop\SQL\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management.exe.config
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\bin\Debug\KTX_Management.exe.config
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\bin\Debug\KTX_Management.exe
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\bin\Debug\KTX_Management.pdb
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\bin\Debug\EntityFramework.dll
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\bin\Debug\EntityFramework.xml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management.csproj.AssemblyReference.cache
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\MainWindow.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\HoaDonDetailForm.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\HopDongForm.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\SinhVienForm.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\MainWindow.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\DashboardView.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\HoaDonDetailForm.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\HoaDonView.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\HopDongForm.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\HopDongView.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\LoginWindow.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\PhongView.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\ReportView.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\SinhVienForm.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\SinhVienView.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\App.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management_Content.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management_MarkupCompile.cache
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management_MarkupCompile.lref
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\DashboardView.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\HoaDonView.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\HopDongView.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\LoginWindow.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\PhongView.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\ReportView.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\SinhVienView.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management.g.resources
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management.Properties.Resources.resources
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management.csproj.GenerateResource.cache
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management.csproj.CoreCompileInputs.cache
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Mana.2823EEB3.Up2Date
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management.exe
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an04\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management.pdb
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\bin\Debug\KTX_Management.exe.config
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\bin\Debug\KTX_Management.exe
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\bin\Debug\KTX_Management.pdb
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\bin\Debug\EntityFramework.dll
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\bin\Debug\EntityFramework.xml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management.csproj.AssemblyReference.cache
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\MainWindow.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\HoaDonDetailForm.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\HopDongForm.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\SinhVienForm.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\MainWindow.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\DashboardView.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\HoaDonDetailForm.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\HoaDonView.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\HopDongForm.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\HopDongView.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\LoginWindow.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\PhongView.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\ReportView.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\SinhVienForm.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\SinhVienView.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\App.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management_Content.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management_MarkupCompile.cache
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management_MarkupCompile.lref
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\DashboardView.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\HoaDonView.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\HopDongView.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\LoginWindow.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\PhongView.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\ReportView.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\Views\SinhVienView.baml
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management.g.resources
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management.Properties.Resources.resources
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management.csproj.GenerateResource.cache
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management.csproj.CoreCompileInputs.cache
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Mana.2823EEB3.Up2Date
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management.exe
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\KTX_Management.pdb
+C:\Users\MY PC\Documents\Hệ quản trị CSDL\De_an_Final\KTX_Management\KTX_Management\KTX_Management\KTX_Management\obj\Debug\App.baml
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\bin\Debug\KTX_Management.exe.config
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\bin\Debug\KTX_Management.exe
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\bin\Debug\KTX_Management.pdb
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\bin\Debug\EntityFramework.dll
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\bin\Debug\EntityFramework.SqlServer.dll
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\bin\Debug\EntityFramework.xml
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\bin\Debug\EntityFramework.SqlServer.xml
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\KTX_Management.csproj.AssemblyReference.cache
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\KTX_Management.exe.config
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\MainWindow.baml
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\Views\HoaDonDetailForm.baml
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\Views\HopDongForm.baml
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\Views\SinhVienForm.baml
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\MainWindow.g.cs
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\Views\DashboardView.g.cs
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\Views\HoaDonDetailForm.g.cs
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\Views\HoaDonView.g.cs
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\Views\HopDongForm.g.cs
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\Views\HopDongView.g.cs
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\Views\LoginWindow.g.cs
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\Views\PhongView.g.cs
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\Views\ReportView.g.cs
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\Views\SinhVienForm.g.cs
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\Views\SinhVienView.g.cs
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\App.g.cs
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\KTX_Management_Content.g.cs
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\GeneratedInternalTypeHelper.g.cs
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\KTX_Management_MarkupCompile.cache
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\KTX_Management_MarkupCompile.lref
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\App.baml
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\Views\DashboardView.baml
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\Views\HoaDonView.baml
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\Views\HopDongView.baml
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\Views\LoginWindow.baml
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\Views\PhongView.baml
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\Views\ReportView.baml
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\Views\SinhVienView.baml
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\KTX_Management.g.resources
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\KTX_Management.Properties.Resources.resources
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\KTX_Management.csproj.GenerateResource.cache
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\KTX_Management.csproj.CoreCompileInputs.cache
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\KTX_Mana.2823EEB3.Up2Date
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\KTX_Management.exe
+D:\Nhom14_QuanLyKTX\Nhom14_QuanLyKTX\KTX_Management\KTX_Management\obj\Debug\KTX_Management.pdb

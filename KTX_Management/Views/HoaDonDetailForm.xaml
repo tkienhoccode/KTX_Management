@@ -1,0 +1,96 @@
+﻿<Window x:Class="KTX_Management.Views.HoaDonDetailForm"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Chi Tiết Hóa Đơn" Height="576" Width="518" WindowStartupLocation="CenterScreen">
+    <Grid Margin="20" Background="White">
+        <Border x:Name="PrintableArea" BorderBrush="#E2E8F0" BorderThickness="1" Padding="20">
+            <StackPanel>
+                <TextBlock Text="PHIẾU THU TIỀN KÝ TÚC XÁ" FontSize="20" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,0,5"/>
+                <TextBlock Text="HUIT DORMITORY" FontSize="14" Foreground="Gray" HorizontalAlignment="Center" Margin="0,0,0,20"/>
+
+                <Separator Margin="0,0,0,20"/>
+
+                <Grid Margin="0,0,0,20">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="25"/>
+                        <RowDefinition Height="25"/>
+                        <RowDefinition Height="25"/>
+                        <RowDefinition Height="25"/>
+                    </Grid.RowDefinitions>
+
+                    <TextBlock Grid.Row="0" Grid.Column="0" Text="Mã hóa đơn:" FontWeight="SemiBold"/>
+                    <TextBlock Grid.Row="0" Grid.Column="1" Text="{Binding CurrentHD.MaHoaDon}" HorizontalAlignment="Right"/>
+
+                    <TextBlock Grid.Row="1" Grid.Column="0" Text="Mã hợp đồng:" FontWeight="SemiBold"/>
+                    <TextBlock Grid.Row="1" Grid.Column="1" Text="{Binding CurrentHD.MaHopDong}" HorizontalAlignment="Right"/>
+
+                    <TextBlock Grid.Row="2" Grid.Column="0" Text="Sinh viên:" FontWeight="SemiBold"/>
+                    <TextBlock Grid.Row="2" Grid.Column="1" Text="{Binding TenSinhVien}" FontWeight="Bold" Foreground="#2563EB" HorizontalAlignment="Right"/>
+
+                    <TextBlock Grid.Row="3" Grid.Column="0" Text="Kỳ thu:" FontWeight="SemiBold"/>
+                    <TextBlock Grid.Row="3" Grid.Column="1" HorizontalAlignment="Right">
+                        <TextBlock.Text>
+                            <MultiBinding StringFormat="Tháng {0}/{1}">
+                                <Binding Path="CurrentHD.Thang"/>
+                                <Binding Path="CurrentHD.Nam"/>
+                            </MultiBinding>
+                        </TextBlock.Text>
+                    </TextBlock>
+                </Grid>
+
+                <TextBlock Text="CHI TIẾT KHOẢN THU" FontWeight="Bold" Margin="0,0,0,10"/>
+
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="30"/>
+                        <RowDefinition Height="30"/>
+                        <RowDefinition Height="30"/>
+                        <RowDefinition Height="30"/>
+                    </Grid.RowDefinitions>
+
+                    <TextBlock Grid.Row="0" Grid.Column="0" Text="Tiền phòng:"/>
+                    <TextBlock Grid.Row="0" Grid.Column="1" Text="{Binding CurrentHD.TienPhong, StringFormat={}{0:N0} đ}"/>
+
+                    <TextBlock Grid.Row="1" Grid.Column="0" Text="Tiền điện:"/>
+                    <TextBlock Grid.Row="1" Grid.Column="1" Text="{Binding CurrentHD.TienDien, StringFormat={}{0:N0} đ}"/>
+
+                    <TextBlock Grid.Row="2" Grid.Column="0" Text="Tiền nước:"/>
+                    <TextBlock Grid.Row="2" Grid.Column="1" Text="{Binding CurrentHD.TienNuoc, StringFormat={}{0:N0} đ}"/>
+
+                    <TextBlock Grid.Row="3" Grid.Column="0" Text="Tiền dịch vụ (Mạng, Xe):"/>
+                    <TextBlock Grid.Row="3" Grid.Column="1" Text="{Binding CurrentHD.TienDichVu, StringFormat={}{0:N0} đ}"/>
+                </Grid>
+
+                <Separator Margin="0,15,0,15"/>
+
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="Auto"/>
+                    </Grid.ColumnDefinitions>
+
+                    <TextBlock Grid.Column="0" Text="TỔNG CỘNG:" FontWeight="Bold" FontSize="16"/>
+                    <TextBlock Grid.Column="1" Text="{Binding CurrentHD.TongTien, StringFormat={}{0:N0} VNĐ}" 
+                               FontWeight="Bold" FontSize="18" Foreground="#DC2626"/>
+                </Grid>
+
+                <TextBlock Text="ĐÃ THANH TOÁN" FontWeight="Bold" Foreground="#10B981" FontSize="16" 
+                           HorizontalAlignment="Center" Margin="0,20,0,0" 
+                           Visibility="{Binding IsPaidVisible}"/>
+            </StackPanel>
+        </Border>
+
+        <Button Content="🖨️ In Hóa Đơn" Height="40" Background="#334155" Foreground="White" 
+                VerticalAlignment="Bottom" Margin="0,0,0,-10"
+                Command="{Binding PrintCommand}"
+                CommandParameter="{Binding ElementName=PrintableArea}"/>
+    </Grid>
+</Window>

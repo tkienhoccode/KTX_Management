@@ -1,0 +1,75 @@
+﻿<Window x:Class="KTX_Management.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="KTX Management" Height="800" Width="1400" WindowStartupLocation="CenterScreen" Background="#F1F5F9">
+    <Grid>
+        <Grid.Resources>
+            <Style TargetType="Button">
+                <Setter Property="Foreground" Value="White"/>
+                <Setter Property="Background" Value="#334155"/>
+                <Setter Property="BorderThickness" Value="0"/>
+                <Setter Property="FontSize" Value="14"/>
+                <Setter Property="Cursor" Value="Hand"/>
+            </Style>
+        </Grid.Resources>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="240"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <Border Background="#0F172A">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <StackPanel Margin="20">
+                    <TextBlock Text="KTX SYSTEM" FontSize="24" FontWeight="Bold" Foreground="White"/>
+                    <TextBlock Text="Dormitory Management" Foreground="#CBD5E1"/>
+                </StackPanel>
+
+                <StackPanel Grid.Row="1" Margin="10">
+                    <Button Content="🏠 Dashboard" Height="45" Margin="0,5" Command="{Binding NavDashboardCommand}"/>
+
+                    <Button Content="👨‍🎓 Sinh viên" Height="45" Margin="0,5" 
+                            Command="{Binding NavSinhVienCommand}" Visibility="{Binding MenuSinhVienVisibility}"/>
+
+                    <Button Content="🏢 Phòng" Height="45" Margin="0,5" 
+                            Command="{Binding NavPhongCommand}" Visibility="{Binding MenuPhongVisibility}"/>
+
+                    <Button Content="📄 Hợp đồng" Height="45" Margin="0,5" Command="{Binding NavHopDongCommand}"/>
+
+                    <Button Content="💰 Hóa đơn" Height="45" Margin="0,5" Command="{Binding NavHoaDonCommand}"/>
+
+                    <Button Content="📊 Báo cáo" Height="45" Margin="0,5" 
+                            Command="{Binding NavBaoCaoCommand}" Visibility="{Binding MenuBaoCaoVisibility}"/>
+
+                    <Button Content="🚪 Đăng xuất" Height="45" Margin="0,5" Command="{Binding DangXuatCommand}"/>
+                </StackPanel>
+
+                <StackPanel Grid.Row="2" Margin="15">
+                    <TextBlock Text="{Binding UserName}" Foreground="White" FontWeight="Bold"/>
+                    <TextBlock Text="{Binding UserRole}" Foreground="#CBD5E1"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <Grid Grid.Column="1">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="70"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <Border Background="White" BorderBrush="#E2E8F0" BorderThickness="0,0,0,1">
+                <TextBlock Text="HỆ THỐNG QUẢN LÝ KÝ TÚC XÁ" FontSize="24" FontWeight="Bold" VerticalAlignment="Center" Margin="20,0"/>
+            </Border>
+
+            <Border Grid.Row="1" Margin="20" Background="White" CornerRadius="15">
+                <ContentControl Content="{Binding CurrentView}"/>
+            </Border>
+        </Grid>
+    </Grid>
+</Window>

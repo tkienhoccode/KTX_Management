@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="00b1301425e84b8496f69261ce2832d1" Name="Diagram1">
+        <EntityTypeShape EntityType="DB_QuanLyKyTucXaModel.HOA_DON" Width="1.5" PointX="5.25" PointY="3" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_QuanLyKyTucXaModel.HOP_DONG" Width="1.5" PointX="3" PointY="3.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_QuanLyKyTucXaModel.LICH_SU_HOAT_DONG" Width="1.5" PointX="2.75" PointY="7.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_QuanLyKyTucXaModel.NHAN_VIEN" Width="1.5" PointX="4.75" PointY="7.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_QuanLyKyTucXaModel.PHONG" Width="1.5" PointX="0.75" PointY="9.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_QuanLyKyTucXaModel.SINH_VIEN" Width="1.5" PointX="0.75" PointY="3.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_QuanLyKyTucXaModel.TAI_KHOAN" Width="1.5" PointX="6.75" PointY="7.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_QuanLyKyTucXaModel.TOA_NHA" Width="1.5" PointX="1.5" PointY="13.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_QuanLyKyTucXaModel.VI_PHAM" Width="1.5" PointX="8.25" PointY="3.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_QuanLyKyTucXaModel.vw_DanhSachSVDangO" Width="1.5" PointX="8.75" PointY="7.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_QuanLyKyTucXaModel.vw_HoaDonChuaThanhToan" Width="1.5" PointX="10.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DB_QuanLyKyTucXaModel.vw_PhongConTrong" Width="1.5" PointX="10.75" PointY="4.75" IsExpanded="true" />
+        <AssociationConnector Association="DB_QuanLyKyTucXaModel.FK_HOADON_HD" ManuallyRouted="false" />
+        <AssociationConnector Association="DB_QuanLyKyTucXaModel.FK_HD_PHONG" ManuallyRouted="false" />
+        <AssociationConnector Association="DB_QuanLyKyTucXaModel.FK_HD_SV" ManuallyRouted="false" />
+        <AssociationConnector Association="DB_QuanLyKyTucXaModel.FK_VP_HD" ManuallyRouted="false" />
+        <AssociationConnector Association="DB_QuanLyKyTucXaModel.FK_PHONG_TOA" ManuallyRouted="false" />
+        <AssociationConnector Association="DB_QuanLyKyTucXaModel.FK_VP_SV" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

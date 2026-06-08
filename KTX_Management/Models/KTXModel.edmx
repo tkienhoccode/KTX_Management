@@ -1,0 +1,986 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+    <Schema Namespace="DB_QuanLyKyTucXaModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <EntityType Name="HOA_DON">
+          <Key>
+            <PropertyRef Name="MaHoaDon" />
+          </Key>
+          <Property Name="MaHoaDon" Type="nchar" MaxLength="10" Nullable="false" />
+          <Property Name="MaHopDong" Type="nchar" MaxLength="10" Nullable="false" />
+          <Property Name="Thang" Type="int" Nullable="false" />
+          <Property Name="Nam" Type="int" Nullable="false" />
+          <Property Name="TienPhong" Type="int" />
+          <Property Name="TienDien" Type="int" />
+          <Property Name="TienNuoc" Type="int" />
+          <Property Name="TienDichVu" Type="int" />
+          <Property Name="TongTien" Type="int" />
+          <Property Name="TrangThaiThanhToan" Type="int" />
+          <Property Name="NgayThanhToan" Type="date" />
+          <Property Name="NgayHetHan" Type="date" />
+          <Property Name="NgayTao" Type="datetime" />
+        </EntityType>
+        <EntityType Name="HOP_DONG">
+          <Key>
+            <PropertyRef Name="MaHopDong" />
+          </Key>
+          <Property Name="MaHopDong" Type="nchar" MaxLength="10" Nullable="false" />
+          <Property Name="MaSV" Type="nchar" MaxLength="10" Nullable="false" />
+          <Property Name="MaPhong" Type="nchar" MaxLength="10" Nullable="false" />
+          <Property Name="NgayBatDau" Type="date" Nullable="false" />
+          <Property Name="NgayKetThuc" Type="date" Nullable="false" />
+          <Property Name="TienCoc" Type="int" />
+          <Property Name="TienThueThang" Type="int" Nullable="false" />
+          <Property Name="TrangThai" Type="int" />
+          <Property Name="NgayTao" Type="datetime" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6005: The data type 'sql_variant' is currently not supported for the target Entity Framework version; the column 'TaiKhoan' in the table 'DB_QuanLyKyTucXa.dbo.LICH_SU_HOAT_DONG' was excluded.-->
+        <EntityType Name="LICH_SU_HOAT_DONG">
+          <Key>
+            <PropertyRef Name="MaLog" />
+          </Key>
+          <Property Name="MaLog" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="NgayThucHien" Type="datetime" />
+          <Property Name="ThaoTac" Type="nvarchar" MaxLength="50" />
+          <Property Name="BangBiTacDong" Type="nvarchar" MaxLength="50" />
+          <Property Name="ChiTiet" Type="nvarchar(max)" />
+        </EntityType>
+        <EntityType Name="NHAN_VIEN">
+          <Key>
+            <PropertyRef Name="MaNV" />
+          </Key>
+          <Property Name="MaNV" Type="nchar" MaxLength="10" Nullable="false" />
+          <Property Name="HoTen" Type="nvarchar" MaxLength="100" Nullable="false" />
+          <Property Name="ChucVu" Type="nvarchar" MaxLength="50" />
+          <Property Name="SDT" Type="varchar" MaxLength="15" />
+          <Property Name="Email" Type="nvarchar" MaxLength="100" />
+          <Property Name="NgayBatDau" Type="date" />
+          <Property Name="TrangThai" Type="bit" />
+          <Property Name="GhiChu" Type="nvarchar" MaxLength="200" />
+        </EntityType>
+        <EntityType Name="PHONG">
+          <Key>
+            <PropertyRef Name="MaPhong" />
+          </Key>
+          <Property Name="MaPhong" Type="nchar" MaxLength="10" Nullable="false" />
+          <Property Name="TenPhong" Type="nvarchar" MaxLength="50" />
+          <Property Name="MaToaNha" Type="nchar" MaxLength="10" />
+          <Property Name="Tang" Type="int" />
+          <Property Name="LoaiPhong" Type="nvarchar" MaxLength="50" />
+          <Property Name="SucChua" Type="int" Nullable="false" />
+          <Property Name="SoNguoiHienTai" Type="int" />
+          <Property Name="GioiTinh" Type="int" />
+          <Property Name="TrangThai" Type="int" />
+          <Property Name="GhiChu" Type="nvarchar" MaxLength="200" />
+        </EntityType>
+        <EntityType Name="SINH_VIEN">
+          <Key>
+            <PropertyRef Name="MaSV" />
+          </Key>
+          <Property Name="MaSV" Type="nchar" MaxLength="10" Nullable="false" />
+          <Property Name="HoTen" Type="nvarchar" MaxLength="100" Nullable="false" />
+          <Property Name="CCCD" Type="varchar" MaxLength="12" />
+          <Property Name="NgaySinh" Type="date" />
+          <Property Name="GioiTinh" Type="bit" />
+          <Property Name="SDT" Type="varchar" MaxLength="15" />
+          <Property Name="Email" Type="nvarchar" MaxLength="100" />
+          <Property Name="DiaChi" Type="nvarchar" MaxLength="200" />
+          <Property Name="MaLop" Type="nvarchar" MaxLength="20" />
+          <Property Name="HeSoMienGiam" Type="decimal" Precision="5" Scale="2" />
+          <Property Name="TrangThai" Type="bit" />
+        </EntityType>
+        <EntityType Name="TAI_KHOAN">
+          <Key>
+            <PropertyRef Name="MaTaiKhoan" />
+          </Key>
+          <Property Name="MaTaiKhoan" Type="nchar" MaxLength="10" Nullable="false" />
+          <Property Name="TenDangNhap" Type="nvarchar" MaxLength="50" Nullable="false" />
+          <Property Name="MatKhau" Type="varchar" MaxLength="256" Nullable="false" />
+          <Property Name="VaiTro" Type="nvarchar" MaxLength="50" />
+          <Property Name="MaLienKet" Type="nchar" MaxLength="10" />
+          <Property Name="NgayTao" Type="datetime" />
+          <Property Name="LanDangNhapCuoi" Type="datetime" />
+          <Property Name="TrangThai" Type="bit" />
+        </EntityType>
+        <EntityType Name="TOA_NHA">
+          <Key>
+            <PropertyRef Name="MaToaNha" />
+          </Key>
+          <Property Name="MaToaNha" Type="nchar" MaxLength="10" Nullable="false" />
+          <Property Name="TenToaNha" Type="nvarchar" MaxLength="100" Nullable="false" />
+          <Property Name="DiaChi" Type="nvarchar" MaxLength="200" />
+          <Property Name="SoTang" Type="int" />
+          <Property Name="GhiChu" Type="nvarchar" MaxLength="200" />
+        </EntityType>
+        <EntityType Name="VI_PHAM">
+          <Key>
+            <PropertyRef Name="MaViPham" />
+          </Key>
+          <Property Name="MaViPham" Type="nchar" MaxLength="10" Nullable="false" />
+          <Property Name="MaSV" Type="nchar" MaxLength="10" Nullable="false" />
+          <Property Name="MaHopDong" Type="nchar" MaxLength="10" />
+          <Property Name="NoiDung" Type="nvarchar" MaxLength="200" />
+          <Property Name="MucPhat" Type="int" />
+          <Property Name="NgayGhiNhan" Type="date" />
+          <Property Name="TrangThai" Type="int" />
+          <Property Name="GhiChu" Type="nvarchar" MaxLength="200" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'DB_QuanLyKyTucXa.dbo.vw_DanhSachSVDangO' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="vw_DanhSachSVDangO">
+          <Key>
+            <PropertyRef Name="MaSV" />
+            <PropertyRef Name="HoTen" />
+            <PropertyRef Name="MaPhong" />
+            <PropertyRef Name="TenToaNha" />
+            <PropertyRef Name="MaHopDong" />
+            <PropertyRef Name="NgayBatDau" />
+            <PropertyRef Name="NgayKetThuc" />
+          </Key>
+          <Property Name="MaSV" Type="nchar" MaxLength="10" Nullable="false" />
+          <Property Name="HoTen" Type="nvarchar" MaxLength="100" Nullable="false" />
+          <Property Name="GioiTinh" Type="bit" />
+          <Property Name="SDT" Type="varchar" MaxLength="15" />
+          <Property Name="MaLop" Type="nvarchar" MaxLength="20" />
+          <Property Name="MaPhong" Type="nchar" MaxLength="10" Nullable="false" />
+          <Property Name="TenPhong" Type="nvarchar" MaxLength="50" />
+          <Property Name="TenToaNha" Type="nvarchar" MaxLength="100" Nullable="false" />
+          <Property Name="MaHopDong" Type="nchar" MaxLength="10" Nullable="false" />
+          <Property Name="NgayBatDau" Type="date" Nullable="false" />
+          <Property Name="NgayKetThuc" Type="date" Nullable="false" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'DB_QuanLyKyTucXa.dbo.vw_HoaDonChuaThanhToan' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="vw_HoaDonChuaThanhToan">
+          <Key>
+            <PropertyRef Name="MaHoaDon" />
+            <PropertyRef Name="Thang" />
+            <PropertyRef Name="Nam" />
+            <PropertyRef Name="MaSV" />
+            <PropertyRef Name="HoTen" />
+            <PropertyRef Name="MaPhong" />
+          </Key>
+          <Property Name="MaHoaDon" Type="nchar" MaxLength="10" Nullable="false" />
+          <Property Name="Thang" Type="int" Nullable="false" />
+          <Property Name="Nam" Type="int" Nullable="false" />
+          <Property Name="TongTien" Type="int" />
+          <Property Name="NgayHetHan" Type="date" />
+          <Property Name="TrangThaiThanhToan" Type="int" />
+          <Property Name="MaSV" Type="nchar" MaxLength="10" Nullable="false" />
+          <Property Name="HoTen" Type="nvarchar" MaxLength="100" Nullable="false" />
+          <Property Name="MaPhong" Type="nchar" MaxLength="10" Nullable="false" />
+        </EntityType>
+        <!--Errors Found During Generation:
+warning 6002: The table/view 'DB_QuanLyKyTucXa.dbo.vw_PhongConTrong' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+        <EntityType Name="vw_PhongConTrong">
+          <Key>
+            <PropertyRef Name="MaPhong" />
+            <PropertyRef Name="TenToaNha" />
+            <PropertyRef Name="SucChua" />
+            <PropertyRef Name="GioiTinhPhong" />
+          </Key>
+          <Property Name="MaPhong" Type="nchar" MaxLength="10" Nullable="false" />
+          <Property Name="TenPhong" Type="nvarchar" MaxLength="50" />
+          <Property Name="LoaiPhong" Type="nvarchar" MaxLength="50" />
+          <Property Name="TenToaNha" Type="nvarchar" MaxLength="100" Nullable="false" />
+          <Property Name="SucChua" Type="int" Nullable="false" />
+          <Property Name="SoNguoiHienTai" Type="int" />
+          <Property Name="SoChoConTrong" Type="int" />
+          <Property Name="GioiTinhPhong" Type="nvarchar" MaxLength="6" Nullable="false" />
+        </EntityType>
+        <Association Name="FK_HD_PHONG">
+          <End Role="PHONG" Type="Self.PHONG" Multiplicity="1" />
+          <End Role="HOP_DONG" Type="Self.HOP_DONG" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="PHONG">
+              <PropertyRef Name="MaPhong" />
+            </Principal>
+            <Dependent Role="HOP_DONG">
+              <PropertyRef Name="MaPhong" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_HD_SV">
+          <End Role="SINH_VIEN" Type="Self.SINH_VIEN" Multiplicity="1" />
+          <End Role="HOP_DONG" Type="Self.HOP_DONG" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="SINH_VIEN">
+              <PropertyRef Name="MaSV" />
+            </Principal>
+            <Dependent Role="HOP_DONG">
+              <PropertyRef Name="MaSV" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_HOADON_HD">
+          <End Role="HOP_DONG" Type="Self.HOP_DONG" Multiplicity="1" />
+          <End Role="HOA_DON" Type="Self.HOA_DON" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="HOP_DONG">
+              <PropertyRef Name="MaHopDong" />
+            </Principal>
+            <Dependent Role="HOA_DON">
+              <PropertyRef Name="MaHopDong" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_PHONG_TOA">
+          <End Role="TOA_NHA" Type="Self.TOA_NHA" Multiplicity="0..1" />
+          <End Role="PHONG" Type="Self.PHONG" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TOA_NHA">
+              <PropertyRef Name="MaToaNha" />
+            </Principal>
+            <Dependent Role="PHONG">
+              <PropertyRef Name="MaToaNha" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_VP_HD">
+          <End Role="HOP_DONG" Type="Self.HOP_DONG" Multiplicity="0..1" />
+          <End Role="VI_PHAM" Type="Self.VI_PHAM" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="HOP_DONG">
+              <PropertyRef Name="MaHopDong" />
+            </Principal>
+            <Dependent Role="VI_PHAM">
+              <PropertyRef Name="MaHopDong" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_VP_SV">
+          <End Role="SINH_VIEN" Type="Self.SINH_VIEN" Multiplicity="1" />
+          <End Role="VI_PHAM" Type="Self.VI_PHAM" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="SINH_VIEN">
+              <PropertyRef Name="MaSV" />
+            </Principal>
+            <Dependent Role="VI_PHAM">
+              <PropertyRef Name="MaSV" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Function Name="fn_KiemTraPhongConCho" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="true" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" ReturnType="bit">
+          <Parameter Name="MaPhong" Type="nchar" Mode="In" />
+        </Function>
+        <Function Name="fn_TinhTienDienBacThang" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="true" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" ReturnType="int">
+          <Parameter Name="ChiSoCu" Type="int" Mode="In" />
+          <Parameter Name="ChiSoMoi" Type="int" Mode="In" />
+        </Function>
+        <Function Name="fn_TinhTongNoSinhVien" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="true" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" ReturnType="int">
+          <Parameter Name="MaSV" Type="nchar" Mode="In" />
+        </Function>
+        <Function Name="sp_ChuyenPhong" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="MaHopDong" Type="nchar" Mode="In" />
+          <Parameter Name="MaPhongMoi" Type="nchar" Mode="In" />
+          <Parameter Name="KetQua" Type="nvarchar" Mode="InOut" />
+        </Function>
+        <Function Name="sp_DangKyPhong" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="MaHopDong" Type="nchar" Mode="In" />
+          <Parameter Name="MaSV" Type="nchar" Mode="In" />
+          <Parameter Name="MaPhong" Type="nchar" Mode="In" />
+          <Parameter Name="NgayBatDau" Type="date" Mode="In" />
+          <Parameter Name="NgayKetThuc" Type="date" Mode="In" />
+          <Parameter Name="TienCoc" Type="int" Mode="In" />
+          <Parameter Name="TienThueThang" Type="int" Mode="In" />
+          <Parameter Name="KetQua" Type="nvarchar" Mode="InOut" />
+        </Function>
+        <Function Name="sp_HuyHopDong" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="MaHopDong" Type="nchar" Mode="In" />
+          <Parameter Name="KetQua" Type="nvarchar" Mode="InOut" />
+        </Function>
+        <Function Name="sp_LapHoaDonHangLoat" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="Thang" Type="int" Mode="In" />
+          <Parameter Name="Nam" Type="int" Mode="In" />
+        </Function>
+        <Function Name="sp_ThanhLyHopDong" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="MaHopDong" Type="nchar" Mode="In" />
+          <Parameter Name="KetQua" Type="nvarchar" Mode="InOut" />
+        </Function>
+        <Function Name="sp_ThanhToanHoaDon" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="MaHoaDon" Type="nchar" Mode="In" />
+          <Parameter Name="KetQua" Type="nvarchar" Mode="InOut" />
+        </Function>
+        <Function Name="sp_ThemSinhVien" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="MaSV" Type="nchar" Mode="In" />
+          <Parameter Name="HoTen" Type="nvarchar" Mode="In" />
+          <Parameter Name="CCCD" Type="varchar" Mode="In" />
+          <Parameter Name="NgaySinh" Type="date" Mode="In" />
+          <Parameter Name="GioiTinh" Type="bit" Mode="In" />
+          <Parameter Name="SDT" Type="varchar" Mode="In" />
+          <Parameter Name="Email" Type="nvarchar" Mode="In" />
+          <Parameter Name="DiaChi" Type="nvarchar" Mode="In" />
+          <Parameter Name="MaLop" Type="nvarchar" Mode="In" />
+          <Parameter Name="HeSoMienGiam" Type="decimal" Mode="In" />
+          <Parameter Name="KetQua" Type="nvarchar" Mode="InOut" />
+        </Function>
+        <Function Name="sp_TinhHoaDonThang" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+          <Parameter Name="MaHoaDon" Type="nchar" Mode="In" />
+          <Parameter Name="MaHopDong" Type="nchar" Mode="In" />
+          <Parameter Name="Thang" Type="int" Mode="In" />
+          <Parameter Name="Nam" Type="int" Mode="In" />
+          <Parameter Name="ChiSoDienCu" Type="int" Mode="In" />
+          <Parameter Name="ChiSoDienMoi" Type="int" Mode="In" />
+          <Parameter Name="ChiSoNuocCu" Type="int" Mode="In" />
+          <Parameter Name="ChiSoNuocMoi" Type="int" Mode="In" />
+          <Parameter Name="TienDichVu" Type="int" Mode="In" />
+          <Parameter Name="KetQua" Type="nvarchar" Mode="InOut" />
+        </Function>
+        <Function Name="sp_XuLyHoaDonQuaHan" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+        <EntityContainer Name="DB_QuanLyKyTucXaModelStoreContainer">
+          <EntitySet Name="HOA_DON" EntityType="Self.HOA_DON" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="HOP_DONG" EntityType="Self.HOP_DONG" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="LICH_SU_HOAT_DONG" EntityType="Self.LICH_SU_HOAT_DONG" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="NHAN_VIEN" EntityType="Self.NHAN_VIEN" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="PHONG" EntityType="Self.PHONG" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="SINH_VIEN" EntityType="Self.SINH_VIEN" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="TAI_KHOAN" EntityType="Self.TAI_KHOAN" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="TOA_NHA" EntityType="Self.TOA_NHA" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="VI_PHAM" EntityType="Self.VI_PHAM" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="vw_DanhSachSVDangO" EntityType="Self.vw_DanhSachSVDangO" store:Type="Views" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+    [vw_DanhSachSVDangO].[MaSV] AS [MaSV], 
+    [vw_DanhSachSVDangO].[HoTen] AS [HoTen], 
+    [vw_DanhSachSVDangO].[GioiTinh] AS [GioiTinh], 
+    [vw_DanhSachSVDangO].[SDT] AS [SDT], 
+    [vw_DanhSachSVDangO].[MaLop] AS [MaLop], 
+    [vw_DanhSachSVDangO].[MaPhong] AS [MaPhong], 
+    [vw_DanhSachSVDangO].[TenPhong] AS [TenPhong], 
+    [vw_DanhSachSVDangO].[TenToaNha] AS [TenToaNha], 
+    [vw_DanhSachSVDangO].[MaHopDong] AS [MaHopDong], 
+    [vw_DanhSachSVDangO].[NgayBatDau] AS [NgayBatDau], 
+    [vw_DanhSachSVDangO].[NgayKetThuc] AS [NgayKetThuc]
+    FROM [dbo].[vw_DanhSachSVDangO] AS [vw_DanhSachSVDangO]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="vw_HoaDonChuaThanhToan" EntityType="Self.vw_HoaDonChuaThanhToan" store:Type="Views" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+    [vw_HoaDonChuaThanhToan].[MaHoaDon] AS [MaHoaDon], 
+    [vw_HoaDonChuaThanhToan].[Thang] AS [Thang], 
+    [vw_HoaDonChuaThanhToan].[Nam] AS [Nam], 
+    [vw_HoaDonChuaThanhToan].[TongTien] AS [TongTien], 
+    [vw_HoaDonChuaThanhToan].[NgayHetHan] AS [NgayHetHan], 
+    [vw_HoaDonChuaThanhToan].[TrangThaiThanhToan] AS [TrangThaiThanhToan], 
+    [vw_HoaDonChuaThanhToan].[MaSV] AS [MaSV], 
+    [vw_HoaDonChuaThanhToan].[HoTen] AS [HoTen], 
+    [vw_HoaDonChuaThanhToan].[MaPhong] AS [MaPhong]
+    FROM [dbo].[vw_HoaDonChuaThanhToan] AS [vw_HoaDonChuaThanhToan]</DefiningQuery>
+          </EntitySet>
+          <EntitySet Name="vw_PhongConTrong" EntityType="Self.vw_PhongConTrong" store:Type="Views" store:Schema="dbo">
+            <DefiningQuery>SELECT 
+    [vw_PhongConTrong].[MaPhong] AS [MaPhong], 
+    [vw_PhongConTrong].[TenPhong] AS [TenPhong], 
+    [vw_PhongConTrong].[LoaiPhong] AS [LoaiPhong], 
+    [vw_PhongConTrong].[TenToaNha] AS [TenToaNha], 
+    [vw_PhongConTrong].[SucChua] AS [SucChua], 
+    [vw_PhongConTrong].[SoNguoiHienTai] AS [SoNguoiHienTai], 
+    [vw_PhongConTrong].[SoChoConTrong] AS [SoChoConTrong], 
+    [vw_PhongConTrong].[GioiTinhPhong] AS [GioiTinhPhong]
+    FROM [dbo].[vw_PhongConTrong] AS [vw_PhongConTrong]</DefiningQuery>
+          </EntitySet>
+          <AssociationSet Name="FK_HD_PHONG" Association="Self.FK_HD_PHONG">
+            <End Role="PHONG" EntitySet="PHONG" />
+            <End Role="HOP_DONG" EntitySet="HOP_DONG" />
+          </AssociationSet>
+          <AssociationSet Name="FK_HD_SV" Association="Self.FK_HD_SV">
+            <End Role="SINH_VIEN" EntitySet="SINH_VIEN" />
+            <End Role="HOP_DONG" EntitySet="HOP_DONG" />
+          </AssociationSet>
+          <AssociationSet Name="FK_HOADON_HD" Association="Self.FK_HOADON_HD">
+            <End Role="HOP_DONG" EntitySet="HOP_DONG" />
+            <End Role="HOA_DON" EntitySet="HOA_DON" />
+          </AssociationSet>
+          <AssociationSet Name="FK_PHONG_TOA" Association="Self.FK_PHONG_TOA">
+            <End Role="TOA_NHA" EntitySet="TOA_NHA" />
+            <End Role="PHONG" EntitySet="PHONG" />
+          </AssociationSet>
+          <AssociationSet Name="FK_VP_HD" Association="Self.FK_VP_HD">
+            <End Role="HOP_DONG" EntitySet="HOP_DONG" />
+            <End Role="VI_PHAM" EntitySet="VI_PHAM" />
+          </AssociationSet>
+          <AssociationSet Name="FK_VP_SV" Association="Self.FK_VP_SV">
+            <End Role="SINH_VIEN" EntitySet="SINH_VIEN" />
+            <End Role="VI_PHAM" EntitySet="VI_PHAM" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema></edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="DB_QuanLyKyTucXaModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityType Name="HOA_DON">
+          <Key>
+            <PropertyRef Name="MaHoaDon" />
+          </Key>
+          <Property Name="MaHoaDon" Type="String" MaxLength="10" FixedLength="true" Unicode="true" Nullable="false" />
+          <Property Name="MaHopDong" Type="String" MaxLength="10" FixedLength="true" Unicode="true" Nullable="false" />
+          <Property Name="Thang" Type="Int32" Nullable="false" />
+          <Property Name="Nam" Type="Int32" Nullable="false" />
+          <Property Name="TienPhong" Type="Int32" />
+          <Property Name="TienDien" Type="Int32" />
+          <Property Name="TienNuoc" Type="Int32" />
+          <Property Name="TienDichVu" Type="Int32" />
+          <Property Name="TongTien" Type="Int32" />
+          <Property Name="TrangThaiThanhToan" Type="Int32" />
+          <Property Name="NgayThanhToan" Type="DateTime" Precision="0" />
+          <Property Name="NgayHetHan" Type="DateTime" Precision="0" />
+          <Property Name="NgayTao" Type="DateTime" Precision="3" />
+          <NavigationProperty Name="HOP_DONG" Relationship="Self.FK_HOADON_HD" FromRole="HOA_DON" ToRole="HOP_DONG" />
+        </EntityType>
+        <EntityType Name="HOP_DONG">
+          <Key>
+            <PropertyRef Name="MaHopDong" />
+          </Key>
+          <Property Name="MaHopDong" Type="String" MaxLength="10" FixedLength="true" Unicode="true" Nullable="false" />
+          <Property Name="MaSV" Type="String" MaxLength="10" FixedLength="true" Unicode="true" Nullable="false" />
+          <Property Name="MaPhong" Type="String" MaxLength="10" FixedLength="true" Unicode="true" Nullable="false" />
+          <Property Name="NgayBatDau" Type="DateTime" Nullable="false" Precision="0" />
+          <Property Name="NgayKetThuc" Type="DateTime" Nullable="false" Precision="0" />
+          <Property Name="TienCoc" Type="Int32" />
+          <Property Name="TienThueThang" Type="Int32" Nullable="false" />
+          <Property Name="TrangThai" Type="Int32" />
+          <Property Name="NgayTao" Type="DateTime" Precision="3" />
+          <NavigationProperty Name="HOA_DON" Relationship="Self.FK_HOADON_HD" FromRole="HOP_DONG" ToRole="HOA_DON" />
+          <NavigationProperty Name="PHONG" Relationship="Self.FK_HD_PHONG" FromRole="HOP_DONG" ToRole="PHONG" />
+          <NavigationProperty Name="SINH_VIEN" Relationship="Self.FK_HD_SV" FromRole="HOP_DONG" ToRole="SINH_VIEN" />
+          <NavigationProperty Name="VI_PHAM" Relationship="Self.FK_VP_HD" FromRole="HOP_DONG" ToRole="VI_PHAM" />
+        </EntityType>
+        <EntityType Name="LICH_SU_HOAT_DONG">
+          <Key>
+            <PropertyRef Name="MaLog" />
+          </Key>
+          <Property Name="MaLog" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="NgayThucHien" Type="DateTime" Precision="3" />
+          <Property Name="ThaoTac" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="BangBiTacDong" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="ChiTiet" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+        </EntityType>
+        <EntityType Name="NHAN_VIEN">
+          <Key>
+            <PropertyRef Name="MaNV" />
+          </Key>
+          <Property Name="MaNV" Type="String" MaxLength="10" FixedLength="true" Unicode="true" Nullable="false" />
+          <Property Name="HoTen" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="ChucVu" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="SDT" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="Email" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="NgayBatDau" Type="DateTime" Precision="0" />
+          <Property Name="TrangThai" Type="Boolean" />
+          <Property Name="GhiChu" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+        </EntityType>
+        <EntityType Name="PHONG">
+          <Key>
+            <PropertyRef Name="MaPhong" />
+          </Key>
+          <Property Name="MaPhong" Type="String" MaxLength="10" FixedLength="true" Unicode="true" Nullable="false" />
+          <Property Name="TenPhong" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="MaToaNha" Type="String" MaxLength="10" FixedLength="true" Unicode="true" />
+          <Property Name="Tang" Type="Int32" />
+          <Property Name="LoaiPhong" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="SucChua" Type="Int32" Nullable="false" />
+          <Property Name="SoNguoiHienTai" Type="Int32" />
+          <Property Name="GioiTinh" Type="Int32" />
+          <Property Name="TrangThai" Type="Int32" />
+          <Property Name="GhiChu" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+          <NavigationProperty Name="HOP_DONG" Relationship="Self.FK_HD_PHONG" FromRole="PHONG" ToRole="HOP_DONG" />
+          <NavigationProperty Name="TOA_NHA" Relationship="Self.FK_PHONG_TOA" FromRole="PHONG" ToRole="TOA_NHA" />
+        </EntityType>
+        <EntityType Name="SINH_VIEN">
+          <Key>
+            <PropertyRef Name="MaSV" />
+          </Key>
+          <Property Name="MaSV" Type="String" MaxLength="10" FixedLength="true" Unicode="true" Nullable="false" />
+          <Property Name="HoTen" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="CCCD" Type="String" MaxLength="12" FixedLength="false" Unicode="false" />
+          <Property Name="NgaySinh" Type="DateTime" Precision="0" />
+          <Property Name="GioiTinh" Type="Boolean" />
+          <Property Name="SDT" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="Email" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+          <Property Name="DiaChi" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+          <Property Name="MaLop" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+          <Property Name="HeSoMienGiam" Type="Decimal" Precision="5" Scale="2" />
+          <Property Name="TrangThai" Type="Boolean" />
+          <NavigationProperty Name="HOP_DONG" Relationship="Self.FK_HD_SV" FromRole="SINH_VIEN" ToRole="HOP_DONG" />
+          <NavigationProperty Name="VI_PHAM" Relationship="Self.FK_VP_SV" FromRole="SINH_VIEN" ToRole="VI_PHAM" />
+        </EntityType>
+        <EntityType Name="TAI_KHOAN">
+          <Key>
+            <PropertyRef Name="MaTaiKhoan" />
+          </Key>
+          <Property Name="MaTaiKhoan" Type="String" MaxLength="10" FixedLength="true" Unicode="true" Nullable="false" />
+          <Property Name="TenDangNhap" Type="String" MaxLength="50" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="MatKhau" Type="String" MaxLength="256" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="VaiTro" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="MaLienKet" Type="String" MaxLength="10" FixedLength="true" Unicode="true" />
+          <Property Name="NgayTao" Type="DateTime" Precision="3" />
+          <Property Name="LanDangNhapCuoi" Type="DateTime" Precision="3" />
+          <Property Name="TrangThai" Type="Boolean" />
+        </EntityType>
+        <EntityType Name="TOA_NHA">
+          <Key>
+            <PropertyRef Name="MaToaNha" />
+          </Key>
+          <Property Name="MaToaNha" Type="String" MaxLength="10" FixedLength="true" Unicode="true" Nullable="false" />
+          <Property Name="TenToaNha" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="DiaChi" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+          <Property Name="SoTang" Type="Int32" />
+          <Property Name="GhiChu" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+          <NavigationProperty Name="PHONGs" Relationship="Self.FK_PHONG_TOA" FromRole="TOA_NHA" ToRole="PHONG" />
+        </EntityType>
+        <EntityType Name="VI_PHAM">
+          <Key>
+            <PropertyRef Name="MaViPham" />
+          </Key>
+          <Property Name="MaViPham" Type="String" MaxLength="10" FixedLength="true" Unicode="true" Nullable="false" />
+          <Property Name="MaSV" Type="String" MaxLength="10" FixedLength="true" Unicode="true" Nullable="false" />
+          <Property Name="MaHopDong" Type="String" MaxLength="10" FixedLength="true" Unicode="true" />
+          <Property Name="NoiDung" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+          <Property Name="MucPhat" Type="Int32" />
+          <Property Name="NgayGhiNhan" Type="DateTime" Precision="0" />
+          <Property Name="TrangThai" Type="Int32" />
+          <Property Name="GhiChu" Type="String" MaxLength="200" FixedLength="false" Unicode="true" />
+          <NavigationProperty Name="HOP_DONG" Relationship="Self.FK_VP_HD" FromRole="VI_PHAM" ToRole="HOP_DONG" />
+          <NavigationProperty Name="SINH_VIEN" Relationship="Self.FK_VP_SV" FromRole="VI_PHAM" ToRole="SINH_VIEN" />
+        </EntityType>
+        <EntityType Name="vw_DanhSachSVDangO">
+          <Key>
+            <PropertyRef Name="MaSV" />
+            <PropertyRef Name="HoTen" />
+            <PropertyRef Name="MaPhong" />
+            <PropertyRef Name="TenToaNha" />
+            <PropertyRef Name="MaHopDong" />
+            <PropertyRef Name="NgayBatDau" />
+            <PropertyRef Name="NgayKetThuc" />
+          </Key>
+          <Property Name="MaSV" Type="String" MaxLength="10" FixedLength="true" Unicode="true" Nullable="false" />
+          <Property Name="HoTen" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="GioiTinh" Type="Boolean" />
+          <Property Name="SDT" Type="String" MaxLength="15" FixedLength="false" Unicode="false" />
+          <Property Name="MaLop" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+          <Property Name="MaPhong" Type="String" MaxLength="10" FixedLength="true" Unicode="true" Nullable="false" />
+          <Property Name="TenPhong" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="TenToaNha" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="MaHopDong" Type="String" MaxLength="10" FixedLength="true" Unicode="true" Nullable="false" />
+          <Property Name="NgayBatDau" Type="DateTime" Nullable="false" Precision="0" />
+          <Property Name="NgayKetThuc" Type="DateTime" Nullable="false" Precision="0" />
+        </EntityType>
+        <EntityType Name="vw_HoaDonChuaThanhToan">
+          <Key>
+            <PropertyRef Name="MaHoaDon" />
+            <PropertyRef Name="Thang" />
+            <PropertyRef Name="Nam" />
+            <PropertyRef Name="MaSV" />
+            <PropertyRef Name="HoTen" />
+            <PropertyRef Name="MaPhong" />
+          </Key>
+          <Property Name="MaHoaDon" Type="String" MaxLength="10" FixedLength="true" Unicode="true" Nullable="false" />
+          <Property Name="Thang" Type="Int32" Nullable="false" />
+          <Property Name="Nam" Type="Int32" Nullable="false" />
+          <Property Name="TongTien" Type="Int32" />
+          <Property Name="NgayHetHan" Type="DateTime" Precision="0" />
+          <Property Name="TrangThaiThanhToan" Type="Int32" />
+          <Property Name="MaSV" Type="String" MaxLength="10" FixedLength="true" Unicode="true" Nullable="false" />
+          <Property Name="HoTen" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="MaPhong" Type="String" MaxLength="10" FixedLength="true" Unicode="true" Nullable="false" />
+        </EntityType>
+        <EntityType Name="vw_PhongConTrong">
+          <Key>
+            <PropertyRef Name="MaPhong" />
+            <PropertyRef Name="TenToaNha" />
+            <PropertyRef Name="SucChua" />
+            <PropertyRef Name="GioiTinhPhong" />
+          </Key>
+          <Property Name="MaPhong" Type="String" MaxLength="10" FixedLength="true" Unicode="true" Nullable="false" />
+          <Property Name="TenPhong" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="LoaiPhong" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+          <Property Name="TenToaNha" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+          <Property Name="SucChua" Type="Int32" Nullable="false" />
+          <Property Name="SoNguoiHienTai" Type="Int32" />
+          <Property Name="SoChoConTrong" Type="Int32" />
+          <Property Name="GioiTinhPhong" Type="String" MaxLength="6" FixedLength="false" Unicode="true" Nullable="false" />
+        </EntityType>
+        <Association Name="FK_HOADON_HD">
+          <End Role="HOP_DONG" Type="Self.HOP_DONG" Multiplicity="1" />
+          <End Role="HOA_DON" Type="Self.HOA_DON" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="HOP_DONG">
+              <PropertyRef Name="MaHopDong" />
+            </Principal>
+            <Dependent Role="HOA_DON">
+              <PropertyRef Name="MaHopDong" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_HD_PHONG">
+          <End Role="PHONG" Type="Self.PHONG" Multiplicity="1" />
+          <End Role="HOP_DONG" Type="Self.HOP_DONG" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="PHONG">
+              <PropertyRef Name="MaPhong" />
+            </Principal>
+            <Dependent Role="HOP_DONG">
+              <PropertyRef Name="MaPhong" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_HD_SV">
+          <End Role="SINH_VIEN" Type="Self.SINH_VIEN" Multiplicity="1" />
+          <End Role="HOP_DONG" Type="Self.HOP_DONG" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="SINH_VIEN">
+              <PropertyRef Name="MaSV" />
+            </Principal>
+            <Dependent Role="HOP_DONG">
+              <PropertyRef Name="MaSV" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_VP_HD">
+          <End Role="HOP_DONG" Type="Self.HOP_DONG" Multiplicity="0..1" />
+          <End Role="VI_PHAM" Type="Self.VI_PHAM" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="HOP_DONG">
+              <PropertyRef Name="MaHopDong" />
+            </Principal>
+            <Dependent Role="VI_PHAM">
+              <PropertyRef Name="MaHopDong" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_PHONG_TOA">
+          <End Role="TOA_NHA" Type="Self.TOA_NHA" Multiplicity="0..1" />
+          <End Role="PHONG" Type="Self.PHONG" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="TOA_NHA">
+              <PropertyRef Name="MaToaNha" />
+            </Principal>
+            <Dependent Role="PHONG">
+              <PropertyRef Name="MaToaNha" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_VP_SV">
+          <End Role="SINH_VIEN" Type="Self.SINH_VIEN" Multiplicity="1" />
+          <End Role="VI_PHAM" Type="Self.VI_PHAM" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="SINH_VIEN">
+              <PropertyRef Name="MaSV" />
+            </Principal>
+            <Dependent Role="VI_PHAM">
+              <PropertyRef Name="MaSV" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="DB_QuanLyKyTucXaEntities2" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="HOA_DON" EntityType="Self.HOA_DON" />
+          <EntitySet Name="HOP_DONG" EntityType="Self.HOP_DONG" />
+          <EntitySet Name="LICH_SU_HOAT_DONG" EntityType="Self.LICH_SU_HOAT_DONG" />
+          <EntitySet Name="NHAN_VIEN" EntityType="Self.NHAN_VIEN" />
+          <EntitySet Name="PHONGs" EntityType="Self.PHONG" />
+          <EntitySet Name="SINH_VIEN" EntityType="Self.SINH_VIEN" />
+          <EntitySet Name="TAI_KHOAN" EntityType="Self.TAI_KHOAN" />
+          <EntitySet Name="TOA_NHA" EntityType="Self.TOA_NHA" />
+          <EntitySet Name="VI_PHAM" EntityType="Self.VI_PHAM" />
+          <EntitySet Name="vw_DanhSachSVDangO" EntityType="Self.vw_DanhSachSVDangO" />
+          <EntitySet Name="vw_HoaDonChuaThanhToan" EntityType="Self.vw_HoaDonChuaThanhToan" />
+          <EntitySet Name="vw_PhongConTrong" EntityType="Self.vw_PhongConTrong" />
+          <AssociationSet Name="FK_HOADON_HD" Association="Self.FK_HOADON_HD">
+            <End Role="HOP_DONG" EntitySet="HOP_DONG" />
+            <End Role="HOA_DON" EntitySet="HOA_DON" />
+          </AssociationSet>
+          <AssociationSet Name="FK_HD_PHONG" Association="Self.FK_HD_PHONG">
+            <End Role="PHONG" EntitySet="PHONGs" />
+            <End Role="HOP_DONG" EntitySet="HOP_DONG" />
+          </AssociationSet>
+          <AssociationSet Name="FK_HD_SV" Association="Self.FK_HD_SV">
+            <End Role="SINH_VIEN" EntitySet="SINH_VIEN" />
+            <End Role="HOP_DONG" EntitySet="HOP_DONG" />
+          </AssociationSet>
+          <AssociationSet Name="FK_VP_HD" Association="Self.FK_VP_HD">
+            <End Role="HOP_DONG" EntitySet="HOP_DONG" />
+            <End Role="VI_PHAM" EntitySet="VI_PHAM" />
+          </AssociationSet>
+          <AssociationSet Name="FK_PHONG_TOA" Association="Self.FK_PHONG_TOA">
+            <End Role="TOA_NHA" EntitySet="TOA_NHA" />
+            <End Role="PHONG" EntitySet="PHONGs" />
+          </AssociationSet>
+          <AssociationSet Name="FK_VP_SV" Association="Self.FK_VP_SV">
+            <End Role="SINH_VIEN" EntitySet="SINH_VIEN" />
+            <End Role="VI_PHAM" EntitySet="VI_PHAM" />
+          </AssociationSet>
+          <FunctionImport Name="sp_ChuyenPhong">
+            <Parameter Name="MaHopDong" Mode="In" Type="String" />
+            <Parameter Name="MaPhongMoi" Mode="In" Type="String" />
+            <Parameter Name="KetQua" Mode="InOut" Type="String" />
+          </FunctionImport>
+          <FunctionImport Name="sp_DangKyPhong">
+            <Parameter Name="MaHopDong" Mode="In" Type="String" />
+            <Parameter Name="MaSV" Mode="In" Type="String" />
+            <Parameter Name="MaPhong" Mode="In" Type="String" />
+            <Parameter Name="NgayBatDau" Mode="In" Type="DateTime" />
+            <Parameter Name="NgayKetThuc" Mode="In" Type="DateTime" />
+            <Parameter Name="TienCoc" Mode="In" Type="Int32" />
+            <Parameter Name="TienThueThang" Mode="In" Type="Int32" />
+            <Parameter Name="KetQua" Mode="InOut" Type="String" />
+          </FunctionImport>
+          <FunctionImport Name="sp_HuyHopDong">
+            <Parameter Name="MaHopDong" Mode="In" Type="String" />
+            <Parameter Name="KetQua" Mode="InOut" Type="String" />
+          </FunctionImport>
+          <FunctionImport Name="sp_LapHoaDonHangLoat">
+            <Parameter Name="Thang" Mode="In" Type="Int32" />
+            <Parameter Name="Nam" Mode="In" Type="Int32" />
+          </FunctionImport>
+          <FunctionImport Name="sp_ThanhLyHopDong">
+            <Parameter Name="MaHopDong" Mode="In" Type="String" />
+            <Parameter Name="KetQua" Mode="InOut" Type="String" />
+          </FunctionImport>
+          <FunctionImport Name="sp_ThanhToanHoaDon">
+            <Parameter Name="MaHoaDon" Mode="In" Type="String" />
+            <Parameter Name="KetQua" Mode="InOut" Type="String" />
+          </FunctionImport>
+          <FunctionImport Name="sp_ThemSinhVien">
+            <Parameter Name="MaSV" Mode="In" Type="String" />
+            <Parameter Name="HoTen" Mode="In" Type="String" />
+            <Parameter Name="CCCD" Mode="In" Type="String" />
+            <Parameter Name="NgaySinh" Mode="In" Type="DateTime" />
+            <Parameter Name="GioiTinh" Mode="In" Type="Boolean" />
+            <Parameter Name="SDT" Mode="In" Type="String" />
+            <Parameter Name="Email" Mode="In" Type="String" />
+            <Parameter Name="DiaChi" Mode="In" Type="String" />
+            <Parameter Name="MaLop" Mode="In" Type="String" />
+            <Parameter Name="HeSoMienGiam" Mode="In" Type="Decimal" />
+            <Parameter Name="KetQua" Mode="InOut" Type="String" />
+          </FunctionImport>
+          <FunctionImport Name="sp_TinhHoaDonThang">
+            <Parameter Name="MaHoaDon" Mode="In" Type="String" />
+            <Parameter Name="MaHopDong" Mode="In" Type="String" />
+            <Parameter Name="Thang" Mode="In" Type="Int32" />
+            <Parameter Name="Nam" Mode="In" Type="Int32" />
+            <Parameter Name="ChiSoDienCu" Mode="In" Type="Int32" />
+            <Parameter Name="ChiSoDienMoi" Mode="In" Type="Int32" />
+            <Parameter Name="ChiSoNuocCu" Mode="In" Type="Int32" />
+            <Parameter Name="ChiSoNuocMoi" Mode="In" Type="Int32" />
+            <Parameter Name="TienDichVu" Mode="In" Type="Int32" />
+            <Parameter Name="KetQua" Mode="InOut" Type="String" />
+          </FunctionImport>
+          <FunctionImport Name="sp_XuLyHoaDonQuaHan" />
+        </EntityContainer>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="DB_QuanLyKyTucXaModelStoreContainer" CdmEntityContainer="DB_QuanLyKyTucXaEntities2">
+          <EntitySetMapping Name="HOA_DON">
+            <EntityTypeMapping TypeName="DB_QuanLyKyTucXaModel.HOA_DON">
+              <MappingFragment StoreEntitySet="HOA_DON">
+                <ScalarProperty Name="MaHoaDon" ColumnName="MaHoaDon" />
+                <ScalarProperty Name="MaHopDong" ColumnName="MaHopDong" />
+                <ScalarProperty Name="Thang" ColumnName="Thang" />
+                <ScalarProperty Name="Nam" ColumnName="Nam" />
+                <ScalarProperty Name="TienPhong" ColumnName="TienPhong" />
+                <ScalarProperty Name="TienDien" ColumnName="TienDien" />
+                <ScalarProperty Name="TienNuoc" ColumnName="TienNuoc" />
+                <ScalarProperty Name="TienDichVu" ColumnName="TienDichVu" />
+                <ScalarProperty Name="TongTien" ColumnName="TongTien" />
+                <ScalarProperty Name="TrangThaiThanhToan" ColumnName="TrangThaiThanhToan" />
+                <ScalarProperty Name="NgayThanhToan" ColumnName="NgayThanhToan" />
+                <ScalarProperty Name="NgayHetHan" ColumnName="NgayHetHan" />
+                <ScalarProperty Name="NgayTao" ColumnName="NgayTao" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="HOP_DONG">
+            <EntityTypeMapping TypeName="DB_QuanLyKyTucXaModel.HOP_DONG">
+              <MappingFragment StoreEntitySet="HOP_DONG">
+                <ScalarProperty Name="MaHopDong" ColumnName="MaHopDong" />
+                <ScalarProperty Name="MaSV" ColumnName="MaSV" />
+                <ScalarProperty Name="MaPhong" ColumnName="MaPhong" />
+                <ScalarProperty Name="NgayBatDau" ColumnName="NgayBatDau" />
+                <ScalarProperty Name="NgayKetThuc" ColumnName="NgayKetThuc" />
+                <ScalarProperty Name="TienCoc" ColumnName="TienCoc" />
+                <ScalarProperty Name="TienThueThang" ColumnName="TienThueThang" />
+                <ScalarProperty Name="TrangThai" ColumnName="TrangThai" />
+                <ScalarProperty Name="NgayTao" ColumnName="NgayTao" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="LICH_SU_HOAT_DONG">
+            <EntityTypeMapping TypeName="DB_QuanLyKyTucXaModel.LICH_SU_HOAT_DONG">
+              <MappingFragment StoreEntitySet="LICH_SU_HOAT_DONG">
+                <ScalarProperty Name="MaLog" ColumnName="MaLog" />
+                <ScalarProperty Name="NgayThucHien" ColumnName="NgayThucHien" />
+                <ScalarProperty Name="ThaoTac" ColumnName="ThaoTac" />
+                <ScalarProperty Name="BangBiTacDong" ColumnName="BangBiTacDong" />
+                <ScalarProperty Name="ChiTiet" ColumnName="ChiTiet" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="NHAN_VIEN">
+            <EntityTypeMapping TypeName="DB_QuanLyKyTucXaModel.NHAN_VIEN">
+              <MappingFragment StoreEntitySet="NHAN_VIEN">
+                <ScalarProperty Name="MaNV" ColumnName="MaNV" />
+                <ScalarProperty Name="HoTen" ColumnName="HoTen" />
+                <ScalarProperty Name="ChucVu" ColumnName="ChucVu" />
+                <ScalarProperty Name="SDT" ColumnName="SDT" />
+                <ScalarProperty Name="Email" ColumnName="Email" />
+                <ScalarProperty Name="NgayBatDau" ColumnName="NgayBatDau" />
+                <ScalarProperty Name="TrangThai" ColumnName="TrangThai" />
+                <ScalarProperty Name="GhiChu" ColumnName="GhiChu" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="PHONGs">
+            <EntityTypeMapping TypeName="DB_QuanLyKyTucXaModel.PHONG">
+              <MappingFragment StoreEntitySet="PHONG">
+                <ScalarProperty Name="MaPhong" ColumnName="MaPhong" />
+                <ScalarProperty Name="TenPhong" ColumnName="TenPhong" />
+                <ScalarProperty Name="MaToaNha" ColumnName="MaToaNha" />
+                <ScalarProperty Name="Tang" ColumnName="Tang" />
+                <ScalarProperty Name="LoaiPhong" ColumnName="LoaiPhong" />
+                <ScalarProperty Name="SucChua" ColumnName="SucChua" />
+                <ScalarProperty Name="SoNguoiHienTai" ColumnName="SoNguoiHienTai" />
+                <ScalarProperty Name="GioiTinh" ColumnName="GioiTinh" />
+                <ScalarProperty Name="TrangThai" ColumnName="TrangThai" />
+                <ScalarProperty Name="GhiChu" ColumnName="GhiChu" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="SINH_VIEN">
+            <EntityTypeMapping TypeName="DB_QuanLyKyTucXaModel.SINH_VIEN">
+              <MappingFragment StoreEntitySet="SINH_VIEN">
+                <ScalarProperty Name="MaSV" ColumnName="MaSV" />
+                <ScalarProperty Name="HoTen" ColumnName="HoTen" />
+                <ScalarProperty Name="CCCD" ColumnName="CCCD" />
+                <ScalarProperty Name="NgaySinh" ColumnName="NgaySinh" />
+                <ScalarProperty Name="GioiTinh" ColumnName="GioiTinh" />
+                <ScalarProperty Name="SDT" ColumnName="SDT" />
+                <ScalarProperty Name="Email" ColumnName="Email" />
+                <ScalarProperty Name="DiaChi" ColumnName="DiaChi" />
+                <ScalarProperty Name="MaLop" ColumnName="MaLop" />
+                <ScalarProperty Name="HeSoMienGiam" ColumnName="HeSoMienGiam" />
+                <ScalarProperty Name="TrangThai" ColumnName="TrangThai" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="TAI_KHOAN">
+            <EntityTypeMapping TypeName="DB_QuanLyKyTucXaModel.TAI_KHOAN">
+              <MappingFragment StoreEntitySet="TAI_KHOAN">
+                <ScalarProperty Name="MaTaiKhoan" ColumnName="MaTaiKhoan" />
+                <ScalarProperty Name="TenDangNhap" ColumnName="TenDangNhap" />
+                <ScalarProperty Name="MatKhau" ColumnName="MatKhau" />
+                <ScalarProperty Name="VaiTro" ColumnName="VaiTro" />
+                <ScalarProperty Name="MaLienKet" ColumnName="MaLienKet" />
+                <ScalarProperty Name="NgayTao" ColumnName="NgayTao" />
+                <ScalarProperty Name="LanDangNhapCuoi" ColumnName="LanDangNhapCuoi" />
+                <ScalarProperty Name="TrangThai" ColumnName="TrangThai" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="TOA_NHA">
+            <EntityTypeMapping TypeName="DB_QuanLyKyTucXaModel.TOA_NHA">
+              <MappingFragment StoreEntitySet="TOA_NHA">
+                <ScalarProperty Name="MaToaNha" ColumnName="MaToaNha" />
+                <ScalarProperty Name="TenToaNha" ColumnName="TenToaNha" />
+                <ScalarProperty Name="DiaChi" ColumnName="DiaChi" />
+                <ScalarProperty Name="SoTang" ColumnName="SoTang" />
+                <ScalarProperty Name="GhiChu" ColumnName="GhiChu" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="VI_PHAM">
+            <EntityTypeMapping TypeName="DB_QuanLyKyTucXaModel.VI_PHAM">
+              <MappingFragment StoreEntitySet="VI_PHAM">
+                <ScalarProperty Name="MaViPham" ColumnName="MaViPham" />
+                <ScalarProperty Name="MaSV" ColumnName="MaSV" />
+                <ScalarProperty Name="MaHopDong" ColumnName="MaHopDong" />
+                <ScalarProperty Name="NoiDung" ColumnName="NoiDung" />
+                <ScalarProperty Name="MucPhat" ColumnName="MucPhat" />
+                <ScalarProperty Name="NgayGhiNhan" ColumnName="NgayGhiNhan" />
+                <ScalarProperty Name="TrangThai" ColumnName="TrangThai" />
+                <ScalarProperty Name="GhiChu" ColumnName="GhiChu" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="vw_DanhSachSVDangO">
+            <EntityTypeMapping TypeName="DB_QuanLyKyTucXaModel.vw_DanhSachSVDangO">
+              <MappingFragment StoreEntitySet="vw_DanhSachSVDangO">
+                <ScalarProperty Name="MaSV" ColumnName="MaSV" />
+                <ScalarProperty Name="HoTen" ColumnName="HoTen" />
+                <ScalarProperty Name="GioiTinh" ColumnName="GioiTinh" />
+                <ScalarProperty Name="SDT" ColumnName="SDT" />
+                <ScalarProperty Name="MaLop" ColumnName="MaLop" />
+                <ScalarProperty Name="MaPhong" ColumnName="MaPhong" />
+                <ScalarProperty Name="TenPhong" ColumnName="TenPhong" />
+                <ScalarProperty Name="TenToaNha" ColumnName="TenToaNha" />
+                <ScalarProperty Name="MaHopDong" ColumnName="MaHopDong" />
+                <ScalarProperty Name="NgayBatDau" ColumnName="NgayBatDau" />
+                <ScalarProperty Name="NgayKetThuc" ColumnName="NgayKetThuc" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="vw_HoaDonChuaThanhToan">
+            <EntityTypeMapping TypeName="DB_QuanLyKyTucXaModel.vw_HoaDonChuaThanhToan">
+              <MappingFragment StoreEntitySet="vw_HoaDonChuaThanhToan">
+                <ScalarProperty Name="MaHoaDon" ColumnName="MaHoaDon" />
+                <ScalarProperty Name="Thang" ColumnName="Thang" />
+                <ScalarProperty Name="Nam" ColumnName="Nam" />
+                <ScalarProperty Name="TongTien" ColumnName="TongTien" />
+                <ScalarProperty Name="NgayHetHan" ColumnName="NgayHetHan" />
+                <ScalarProperty Name="TrangThaiThanhToan" ColumnName="TrangThaiThanhToan" />
+                <ScalarProperty Name="MaSV" ColumnName="MaSV" />
+                <ScalarProperty Name="HoTen" ColumnName="HoTen" />
+                <ScalarProperty Name="MaPhong" ColumnName="MaPhong" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="vw_PhongConTrong">
+            <EntityTypeMapping TypeName="DB_QuanLyKyTucXaModel.vw_PhongConTrong">
+              <MappingFragment StoreEntitySet="vw_PhongConTrong">
+                <ScalarProperty Name="MaPhong" ColumnName="MaPhong" />
+                <ScalarProperty Name="TenPhong" ColumnName="TenPhong" />
+                <ScalarProperty Name="LoaiPhong" ColumnName="LoaiPhong" />
+                <ScalarProperty Name="TenToaNha" ColumnName="TenToaNha" />
+                <ScalarProperty Name="SucChua" ColumnName="SucChua" />
+                <ScalarProperty Name="SoNguoiHienTai" ColumnName="SoNguoiHienTai" />
+                <ScalarProperty Name="SoChoConTrong" ColumnName="SoChoConTrong" />
+                <ScalarProperty Name="GioiTinhPhong" ColumnName="GioiTinhPhong" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <FunctionImportMapping FunctionImportName="sp_ChuyenPhong" FunctionName="DB_QuanLyKyTucXaModel.Store.sp_ChuyenPhong" />
+          <FunctionImportMapping FunctionImportName="sp_DangKyPhong" FunctionName="DB_QuanLyKyTucXaModel.Store.sp_DangKyPhong" />
+          <FunctionImportMapping FunctionImportName="sp_HuyHopDong" FunctionName="DB_QuanLyKyTucXaModel.Store.sp_HuyHopDong" />
+          <FunctionImportMapping FunctionImportName="sp_LapHoaDonHangLoat" FunctionName="DB_QuanLyKyTucXaModel.Store.sp_LapHoaDonHangLoat" />
+          <FunctionImportMapping FunctionImportName="sp_ThanhLyHopDong" FunctionName="DB_QuanLyKyTucXaModel.Store.sp_ThanhLyHopDong" />
+          <FunctionImportMapping FunctionImportName="sp_ThanhToanHoaDon" FunctionName="DB_QuanLyKyTucXaModel.Store.sp_ThanhToanHoaDon" />
+          <FunctionImportMapping FunctionImportName="sp_ThemSinhVien" FunctionName="DB_QuanLyKyTucXaModel.Store.sp_ThemSinhVien" />
+          <FunctionImportMapping FunctionImportName="sp_TinhHoaDonThang" FunctionName="DB_QuanLyKyTucXaModel.Store.sp_TinhHoaDonThang" />
+          <FunctionImportMapping FunctionImportName="sp_XuLyHoaDonQuaHan" FunctionName="DB_QuanLyKyTucXaModel.Store.sp_XuLyHoaDonQuaHan" />
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="true" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="false" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="None" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>

@@ -1,0 +1,68 @@
+﻿<UserControl x:Class="KTX_Management.Views.DashboardView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:KTX_Management.ViewModels">
+
+    <UserControl.DataContext>
+        <vm:DashboardViewModel/>
+    </UserControl.DataContext>
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="20">
+            <TextBlock Text="TỔNG QUAN HỆ THỐNG" FontSize="28" FontWeight="Bold" Foreground="#0F172A"/>
+            <TextBlock Text="Thống kê nhanh dữ liệu ký túc xá" FontSize="14" Foreground="#64748B" Margin="0,5,0,20"/>
+
+            <UniformGrid Rows="2" Columns="3">
+
+                <Border Margin="10" Padding="20" Background="#2563EB" CornerRadius="15">
+                    <StackPanel>
+                        <TextBlock Text="👨‍🎓" FontSize="32"/>
+                        <TextBlock Text="Sinh viên" FontSize="16" Margin="0,10,0,0" Foreground="White"/>
+                        <TextBlock Text="{Binding TongSinhVien}" FontSize="40" FontWeight="Bold" Foreground="White"/>
+                    </StackPanel>
+                </Border>
+
+                <Border Margin="10" Padding="20" Background="#059669" CornerRadius="15">
+                    <StackPanel>
+                        <TextBlock Text="🏢" FontSize="32"/>
+                        <TextBlock Text="Phòng" FontSize="16" Margin="0,10,0,0" Foreground="White"/>
+                        <TextBlock Text="{Binding TongPhong}" FontSize="40" FontWeight="Bold" Foreground="White"/>
+                    </StackPanel>
+                </Border>
+
+                <Border Margin="10" Padding="20" Background="#D97706" CornerRadius="15">
+                    <StackPanel>
+                        <TextBlock Text="📄" FontSize="32"/>
+                        <TextBlock Text="Hợp đồng đang hiệu lực" FontSize="16" Margin="0,10,0,0" Foreground="White"/>
+                        <TextBlock Text="{Binding TongHopDong}" FontSize="40" FontWeight="Bold" Foreground="White"/>
+                    </StackPanel>
+                </Border>
+
+                <Border Margin="10" Padding="20" Background="#DC2626" CornerRadius="15">
+                    <StackPanel>
+                        <TextBlock Text="💰" FontSize="32"/>
+                        <TextBlock Text="Tổng hóa đơn" FontSize="16" Margin="0,10,0,0" Foreground="White"/>
+                        <TextBlock Text="{Binding TongHoaDon}" FontSize="40" FontWeight="Bold" Foreground="White"/>
+                    </StackPanel>
+                </Border>
+
+                <Border Margin="10" Padding="20" Background="#7C3AED" CornerRadius="15">
+                    <StackPanel>
+                        <TextBlock Text="🛏️" FontSize="32"/>
+                        <TextBlock Text="Phòng đã đầy" FontSize="16" Margin="0,10,0,0" Foreground="White"/>
+                        <TextBlock Text="{Binding PhongDay}" FontSize="40" FontWeight="Bold" Foreground="White"/>
+                    </StackPanel>
+                </Border>
+
+                <Border Margin="10" Padding="20" Background="#0891B2" CornerRadius="15">
+                    <StackPanel>
+                        <TextBlock Text="⚠️" FontSize="32"/>
+                        <TextBlock Text="Hóa đơn nợ/quá hạn" FontSize="16" Margin="0,10,0,0" Foreground="White"/>
+                        <TextBlock Text="{Binding HoaDonChuaTT}" FontSize="40" FontWeight="Bold" Foreground="White"/>
+                    </StackPanel>
+                </Border>
+
+            </UniformGrid>
+        </StackPanel>
+    </ScrollViewer>
+</UserControl>

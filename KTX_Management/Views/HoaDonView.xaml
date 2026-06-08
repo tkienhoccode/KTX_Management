@@ -1,0 +1,49 @@
+﻿<UserControl x:Class="KTX_Management.Views.HoaDonView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:KTX_Management.ViewModels">
+
+    <UserControl.DataContext>
+        <vm:HoaDonViewModel/>
+    </UserControl.DataContext>
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Orientation="Horizontal">
+            <TextBox Width="200" Height="35" Text="{Binding SearchText, UpdateSourceTrigger=PropertyChanged}"/>
+            <Button Content="Tìm" Width="100" Margin="10,0" Command="{Binding SearchCommand}"/>
+
+            <Button Content="Tất cả" Width="100" Margin="10,0" Command="{Binding FilterAllCommand}"/>
+            <Button Content="Chưa thanh toán" Width="150" Margin="10,0" Command="{Binding FilterUnpaidCommand}"/>
+
+            <Button Content="Xem chi tiết" Width="120" Margin="10,0" Background="#2563EB" Foreground="White" 
+                    Command="{Binding ViewDetailCommand}"/>
+
+            <Button Content="Thanh toán ngay" Width="150" Margin="10,0" Background="#10B981" Foreground="White" 
+                    Command="{Binding PayCommand}"/>
+            
+            <Button Content="Lập hóa đơn tháng này" Width="150" Margin="10,0" Background="#F59E0B" Foreground="White" 
+                    Command="{Binding CreateInvoicesCommand}"/>
+
+            <Button Content="Quét nợ quá hạn" Width="130" Margin="10,0" Background="#DC2626" Foreground="White" 
+                    Command="{Binding ScanOverdueCommand}"/>
+        </StackPanel>
+
+        <DataGrid Grid.Row="1" Margin="0,10,0,0" AutoGenerateColumns="False" 
+                  ItemsSource="{Binding DanhSachHoaDon}"
+                  SelectedItem="{Binding SelectedHoaDon}">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Mã HĐ" Binding="{Binding MaHoaDon}"/>
+                <DataGridTextColumn Header="Mã Hợp Đồng" Binding="{Binding MaHopDong}"/>
+                <DataGridTextColumn Header="Tháng" Binding="{Binding Thang}"/>
+                <DataGridTextColumn Header="Năm" Binding="{Binding Nam}"/>
+                <DataGridTextColumn Header="Tổng Tiền" Binding="{Binding TongTien}"/>
+                <DataGridTextColumn Header="Trạng Thái (1:Chưa, 2:Đã, 3:Trễ)" Binding="{Binding TrangThaiThanhToan}"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</UserControl>
